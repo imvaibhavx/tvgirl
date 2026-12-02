@@ -1,6 +1,9 @@
+from dotenv import load_dotenv
+load_dotenv()
 import mlflow
 import pandas as pd
 from sklearn.metrics import accuracy_score, f1_score, precision_recall_fscore_support
+
 
 from src.models.baseline import MODEL, predict
 
