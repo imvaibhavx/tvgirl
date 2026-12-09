@@ -28,5 +28,19 @@ services:
     volumes:
       - warehouse_data:/var/lib/postgresql/data
 
+  api:
+    build: .
+    container_name: review_api
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      WAREHOUSE_HOST: warehouse
+      WAREHOUSE_PORT: "5432"
+    ports:
+      - "8000:8000"
+    depends_on:
+      - warehouse
+
 volumes:
   warehouse_data:
