@@ -1,0 +1,26 @@
+services:
+  warehouse:
+    image: postgres:16
+    container_name: reviews_db
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - warehouse_data:/var/lib/postgresql/data
+
+  api:
+    build: .
+    container_name: review_api
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      WAREHOUSE_HOST: warehouse
+      WAREHOUSE_PORT: "5432"
+    ports:
+      - "80:8000"
+    depends_on:
+      - warehouse
+
+volumes:
+  warehouse_data:

@@ -225,3 +225,5 @@ mlruns/
 mlflow.db
 
 /models/
+
+reviews_dump.sql
