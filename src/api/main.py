@@ -1,7 +1,7 @@
 import json
 from contextlib import asynccontextmanager
 from pathlib import Path
-
+from fastapi.responses import RedirectResponse
 import joblib
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
@@ -25,6 +25,11 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="Entertainment Review Analyzer", lifespan=lifespan)
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse("/docs")
 
 
 class Review(BaseModel):
