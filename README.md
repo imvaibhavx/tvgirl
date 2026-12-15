@@ -5,11 +5,10 @@
 An end-to-end MLOps project that collects Steam game reviews, scores their sentiment, tags what players are talking about (bugs, performance, story, and so on), and serves the results through a containerized API.
  
 **Live demo:** https://tvgirl.onrender.com (interactive API docs open at the root)
+
 **Experiment tracking:** https://dagshub.com/imvaibhavx/tvgirl
  
 > The demo runs on Render's free tier, which sleeps after 15 minutes without traffic. The first request after a quiet period can take about a minute to wake it up.
- 
-![API docs](docs/images/api-docs.png)
  
 ## What it does
  
