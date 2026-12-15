@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-12-15",
+  "games": {
+    "Baldur's Gate 3": {
+      "game": "Baldur's Gate 3",
+      "reviews": 1207,
+      "model_positive_pct": 93.5,
+      "steam_thumbs_up_pct": 97.0,
+      "aspects": [
+        {
+          "aspect": "story",
+          "mentions": 287,
+          "negative_pct": 11.5,
+          "lift": 1.76
+        },
+        {
+          "aspect": "gameplay",
+          "mentions": 238,
+          "negative_pct": 11.3,
+          "lift": 1.73
+        },
+        {
+          "aspect": "graphics",
+          "mentions": 66,
+          "negative_pct": 6.1,
+          "lift": 0.93
+        },
+        {
+          "aspect": "bugs",
+          "mentions": 20,
+          "negative_pct": 50.0,
+          "lift": 7.64
+        },
+        {
+          "aspect": "community",
+          "mentions": 15,
+          "negative_pct": 13.3,
+          "lift": 2.04
+        },
+        {
+          "aspect": "performance",
+          "mentions": 10,
+          "negative_pct": 10.0,
+          "lift": 1.53
+        },
+        {
+          "aspect": "monetization",
+          "mentions": 4,
+          "negative_pct": 75.0,
+          "lift": 11.46
+        }
+      ]
+    },
+    "Cyberpunk 2077": {
+      "game": "Cyberpunk 2077",
+      "reviews": 1455,
+      "model_positive_pct": 90.9,
+      "steam_thumbs_up_pct": 93.3,
+      "aspects": [
+        {
+          "aspect": "story",
+          "mentions": 367,
+          "negative_pct": 9.3,
+          "lift": 1.01
+        },
+        {
+          "aspect": "gameplay",
+          "mentions": 266,
+          "negative_pct": 9.0,
+          "lift": 0.99
+        },
+        {
+          "aspect": "bugs",
+          "mentions": 175,
+          "negative_pct": 31.4,
+          "lift": 3.44
+        },
+        {
+          "aspect": "graphics",
+          "mentions": 140,
+          "negative_pct": 5.7,
+          "lift": 0.63
+        },
+        {
+          "aspect": "performance",
+          "mentions": 47,
+          "negative_pct": 17.0,
+          "lift": 1.86
+        },
+        {
+          "aspect": "community",
+          "mentions": 14,
+          "negative_pct": 35.7,
+          "lift": 3.91
+        },
+        {
+          "aspect": "monetization",
+          "mentions": 2,
+          "negative_pct": 100.0,
+          "lift": 10.94
+        }
+      ]
+    },
+    "Elden Ring": {
+      "game": "Elden Ring",
+      "reviews": 1032,
+      "model_positive_pct": 92.1,
+      "steam_thumbs_up_pct": 95.1,
+      "aspects": [
+        {
+          "aspect": "gameplay",
+          "mentions": 256,
+          "negative_pct": 12.5,
+          "lift": 1.57
+        },
+        {
+          "aspect": "story",
+          "mentions": 96,
+          "negative_pct": 9.4,
+          "lift": 1.18
+        },
+        {
+          "aspect": "graphics",
+          "mentions": 92,
+          "negative_pct": 10.9,
+          "lift": 1.37
+        },
+        {
+          "aspect": "performance",
+          "mentions": 16,
+          "negative_pct": 25.0,
+          "lift": 3.15
+        },
+        {
+          "aspect": "bugs",
+          "mentions": 8,
+          "negative_pct": 75.0,
+          "lift": 9.44
+        },
+        {
+          "aspect": "community",
+          "mentions": 6,
+          "negative_pct": 50.0,
+          "lift": 6.29
+        },
+        {
+          "aspect": "monetization",
+          "mentions": 3,
+          "negative_pct": 100.0,
+          "lift": 12.59
+        }
+      ]
+    },
+    "Dota 2": {
+      "game": "Dota 2",
+      "reviews": 493,
+      "model_positive_pct": 65.3,
+      "steam_thumbs_up_pct": 70.8,
+      "aspects": [
+        {
+          "aspect": "community",
+          "mentions": 59,
+          "negative_pct": 74.6,
+          "lift": 2.15
+        },
+        {
+          "aspect": "gameplay",
+          "mentions": 56,
+          "negative_pct": 41.1,
+          "lift": 1.18
+        },
+        {
+          "aspect": "performance",
+          "mentions": 13,
+          "negative_pct": 76.9,
+          "lift": 2.22
+        },
+        {
+          "aspect": "bugs",
+          "mentions": 11,
+          "negative_pct": 72.7,
+          "lift": 2.1
+        },
+        {
+          "aspect": "monetization",
+          "mentions": 7,
+          "negative_pct": 71.4,
+          "lift": 2.06
+        },
+        {
+          "aspect": "story",
+          "mentions": 5,
+          "negative_pct": 80.0,
+          "lift": 2.31
+        },
+        {
+          "aspect": "graphics",
+          "mentions": 4,
+          "negative_pct": 25.0,
+          "lift": 0.72
+        }
+      ]
+    }
+  }
+}
